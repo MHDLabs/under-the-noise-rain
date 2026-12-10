@@ -1,27 +1,17 @@
-<div align="center" dir="rtl">
+<div align="center">
 
-<img src="poster.png" alt="پوستر رمان زیر بارانِ نویز" width="100%" />
+<img src="poster.png" alt="Under the Noise Rain novel poster" width="100%" />
 
-# 🌧️ زیر بارانِ نویز
-### 📻 بعضی صداها، حتی از دلِ نویز، راهشان را پیدا می‌کنند.
+# 🌧️ Under the Noise Rain
+### Some voices find their way through the noise.
 
-**یک رمان فارسیِ پسارستاخیزی؛ دربارهٔ بقا، سکوت، سیگنال‌ها و پیوندهایی که در جهانی ازهم‌پاشیده هنوز شکل می‌گیرند.**
+**A Persian post-apocalyptic novel about survival, silence, signals, and human connections in a fractured world.**
 
-<br />
+[![Read Online](https://img.shields.io/badge/READ_ONLINE-Open_the_reader-18243a?style=for-the-badge)](https://mhdlabs.github.io/under-the-noise-rain/)
+[![Android](https://img.shields.io/badge/ANDROID-Download_APK-287a55?style=for-the-badge)](https://github.com/MHDLabs/under-the-noise-rain/raw/refs/heads/main/under-the-noise-rain.apk)
+[![Privacy](https://img.shields.io/badge/PRIVACY-Privacy_Policy-35445d?style=for-the-badge)](privacy.html)
 
-<a href="https://mhdlabs.github.io/under-the-noise-rain/">
-  <img src="https://img.shields.io/badge/📖_READ_ONLINE-مطالعه_آنلاین-18243a?style=for-the-badge" alt="مطالعه آنلاین" />
-</a>
-<a href="https://github.com/MHDLabs/under-the-noise-rain/raw/refs/heads/main/under-the-noise-rain.apk">
-  <img src="https://img.shields.io/badge/🤖_ANDROID-دانلود_APK-287a55?style=for-the-badge" alt="دانلود نسخه اندروید" />
-</a>
-<a href="privacy.html">
-  <img src="https://img.shields.io/badge/🔒_PRIVACY-حریم_خصوصی-35445d?style=for-the-badge" alt="سیاست حریم خصوصی" />
-</a>
-
-<br />
-
-![Persian](https://img.shields.io/badge/LANGUAGE-Persian%20%7C%20RTL-405c78?style=flat-square)
+![Language](https://img.shields.io/badge/STORY_LANGUAGE-Persian%20%7C%20RTL-405c78?style=flat-square)
 ![PWA](https://img.shields.io/badge/APP-PWA-6d527f?style=flat-square)
 ![Offline](https://img.shields.io/badge/READING-Offline%20Cache-39735c?style=flat-square)
 ![Stack](https://img.shields.io/badge/STACK-Vanilla%20HTML%20%7C%20CSS%20%7C%20JS-8b6b3e?style=flat-square)
@@ -30,168 +20,162 @@
 
 ---
 
-## 🛰️ دربارهٔ داستان
+## 🛰️ About the Story
 
-جهان دیگر شبیه گذشته نیست. پس از فروپاشی نظمِ آشنا، جاده‌ها ناامن شده‌اند، ارتباط‌ها از کار افتاده‌اند و هر صدای ناشناسی می‌تواند معنایی بیشتر از یک خش‌خش ساده داشته باشد.
+The world is no longer what it used to be. Familiar systems have collapsed, roads have become dangerous, communications have failed, and every unfamiliar sound may mean more than a little static.
 
-مهدی در میان خرابه‌ها به دنبال ابزارهای ارتباطی، آنتن‌ها و ردّی از شبکه‌ای خاموش می‌گردد. در این مسیر، آشنایی با مهیا ماجرا را از یک تلاش ساده برای زنده‌ماندن فراتر می‌برد.
+Mahdi searches the ruins for communication equipment, antennas, and traces of a silent network. Meeting Mahya turns the journey into something more than a simple attempt to survive.
 
-**«زیر بارانِ نویز»** قصه‌ای دربارهٔ تنهایی، اعتماد، بقا و پیدا کردن یک صدای انسانی در میان هزاران فرکانس مرده است. 🌫️
+**Under the Noise Rain** is a story about loneliness, trust, survival, and finding a human voice among thousands of dead frequencies.
 
-## ✨ در این پروژه چه چیزی منتظر شماست؟
+> The novel itself is written in Persian. This repository documentation is in English; the story text and reader interface remain Persian by design.
 
-| قابلیت | توضیحات |
+## ✨ Reader Features
+
+| Feature | Description |
 | --- | --- |
-| 📚 **خوانندهٔ فارسی** | رابط راست‌چین و مناسب مطالعهٔ متن فارسی |
-| 📖 **۴۱ بخش داستانی** | مقدمه به‌همراه ۴۰ فصل ثبت‌شده در فهرست |
-| 🌗 **تم روشن و تاریک** | انتخاب حالت مطالعه متناسب با محیط |
-| 🖋️ **۸ حالت قلم** | قلم سیستمی، وزیرمتن، امیری، تنها، گندم و نستعلیق با وزن‌های مختلف |
-| 🔎 **تنظیمات مطالعه** | اندازهٔ قلم، فاصلهٔ خطوط و عرض متن در دسکتاپ |
-| 🧭 **ناوبری فصل‌ها** | فهرست فصل‌ها، حرکت به فصل قبل و بعد و نشان‌گذاری فصل‌های خوانده‌شده |
-| 💾 **ذخیرهٔ پیشرفت** | نگهداری تنظیمات، وضعیت مطالعه و موقعیت خواندن روی همان دستگاه |
-| 📱 **حالت مطالعهٔ فراگیر** | تجربهٔ خلوت‌تر هنگام مطالعه روی موبایل |
-| 🌐 **PWA** | امکان افزودن نسخهٔ وب به صفحهٔ اصلی دستگاه‌های پشتیبانی‌شده |
-| 📴 **پشتیبانی آفلاین** | کش فایل‌های برنامه و فصل‌هایی که قبلاً دریافت شده‌اند |
+| 📚 Persian reader | Right-to-left layout designed for Persian text. |
+| 📖 41 story entries | An introduction and 40 chapters listed in the manifest. |
+| 🌗 Light and dark themes | Choose a reading theme for your environment. |
+| 🖋️ Multiple fonts | Eight font choices, including bundled Persian typefaces. |
+| 🔎 Reading controls | Adjust font size, line spacing, and desktop text width. |
+| 🧭 Chapter navigation | Browse chapters, move between entries, and mark chapters as read. |
+| 💾 Local progress | Reading position, preferences, and progress stay on the current device. |
+| 📱 Focus mode | A quieter reading experience on mobile devices. |
+| 🌐 PWA support | Add the web reader to the home screen on supported devices. |
+| 📴 Offline reading | Cache application files and chapters after they have been loaded. |
 
-## 🚀 راه‌های دسترسی
+## 🚀 Access the Project
 
-### 🌐 مطالعه در مرورگر
+### Read in a browser
 
-برای شروع مطالعه، وارد نسخهٔ آنلاین شوید:
+Open the hosted reader:
 
-**[📖 ورود به خوانندهٔ آنلاین](https://mhdlabs.github.io/under-the-noise-rain/)**
+**[📖 Open the online reader](https://mhdlabs.github.io/under-the-noise-rain/)**
 
-### 🤖 نسخهٔ اندروید
+### Android application
 
-فایل APK در ریشهٔ مخزن قرار دارد و از لینک زیر قابل دریافت است:
+The APK is available in the repository root:
 
-**[⬇️ دانلود مستقیم زیر بارانِ نویز برای اندروید](https://github.com/MHDLabs/under-the-noise-rain/raw/refs/heads/main/under-the-noise-rain.apk)**
+**[⬇️ Download the Android APK](https://github.com/MHDLabs/under-the-noise-rain/raw/refs/heads/main/under-the-noise-rain.apk)**
 
-> نکته: این لینک فایل APK موجود در شاخهٔ اصلی مخزن را دریافت می‌کند. پیش از نصب، تنظیمات امنیتی و مجوز نصب برنامه از منبع موردنظر را در دستگاه خود بررسی کنید.
+This link downloads the APK from the repository's `main` branch. Review your device's installation settings and verify the source before installing.
 
-### 📲 نصب نسخهٔ وب به‌شکل PWA
+### Install the web app
 
-در مرورگر سازگار، سایت را باز کنید و از گزینهٔ **Install app** یا **Add to Home Screen** برای افزودن آن به صفحهٔ اصلی استفاده کنید. نام و محل این گزینه بسته به مرورگر و دستگاه ممکن است متفاوت باشد.
+On a compatible browser, open the reader and use **Install app** or **Add to Home Screen**. The option's name and location depend on the browser and device.
 
-## 📴 مطالعه بدون اینترنت چطور کار می‌کند؟
+## 📴 How Offline Reading Works
 
-برنامه از **Service Worker** و Cache مرورگر استفاده می‌کند:
+The reader uses a Service Worker and the browser Cache API:
 
-1. در اولین بازدید، فایل‌های اصلی برنامه دریافت و در حافظهٔ کش ذخیره می‌شوند.
-2. فصل‌ها هنگام دریافت موفق، در کش محتوای برنامه قرار می‌گیرند.
-3. در بازدیدهای بعدی، اگر اینترنت در دسترس نباشد، نسخهٔ کش‌شدهٔ فایل‌ها و فصل‌های دریافت‌شده می‌توانند نمایش داده شوند.
+1. On the first visit, the application downloads and caches its core files.
+2. Chapters are added to the content cache after they have been loaded successfully.
+3. On later visits, cached application files and previously downloaded chapters can remain available without an internet connection.
 
-**توجه:** برای اینکه یک فصل را آفلاین بخوانید، باید آن فصل قبلاً با موفقیت بارگذاری و کش شده باشد. آفلاین بودن به معنی دریافت خودکار تمام فصل‌ها پیش از اولین بازدید نیست.
+**Important:** A chapter must have been loaded and cached successfully before it can be read offline. Offline support does not mean that every chapter is downloaded automatically on the first visit.
 
-## 🔐 حریم خصوصی
+## 🔐 Privacy
 
-حریم خصوصی بخشی از طراحی این خواننده است:
+Privacy is part of the reader's design:
 
-- 🔸 برای مطالعه، ساخت حساب کاربری یا ورود اجباری وجود ندارد.
-- 🔸 تنظیمات خواندن و پیشرفت مطالعه روی حافظهٔ محلی همان دستگاه ذخیره می‌شوند.
-- 🔸 متن رمان و پیشرفت مطالعه برای سرور پروژه ارسال نمی‌شوند.
-- 🔸 فصل‌ها و فایل‌های سایت از میزبان رسمی پروژه دریافت می‌شوند و پس از کش‌شدن، امکان مطالعهٔ آفلاین فراهم می‌شود.
+- No account or sign-in is required to read.
+- Reading preferences and progress are stored locally on the same device.
+- The novel text and reading progress are not sent to the project's servers.
+- Site files and chapters are served from the project's official hosting. Cached content can be read offline.
 
-📄 [مشاهدهٔ سیاست حریم خصوصی](privacy.html)
+See the [Privacy Policy](privacy.html).
 
-## 🛠️ اجرای محلی
+## 🛠️ Run Locally
 
-این پروژه با **HTML، CSS و JavaScript خالص** ساخته شده و برای اجرای نسخهٔ وب به مرحلهٔ Build یا نصب وابستگی‌های npm نیاز ندارد.
+The web reader is built with **vanilla HTML, CSS, and JavaScript**. It does not require a build step or npm dependencies.
 
-ابتدا مخزن را دریافت کنید:
+Clone the repository:
 
 ```bash
 git clone https://github.com/MHDLabs/under-the-noise-rain.git
 cd under-the-noise-rain
 ```
 
-سپس یک وب‌سرور محلی اجرا کنید:
+Start a local web server:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-حالا در مرورگر باز کنید:
+Open the reader:
 
 ```text
 http://localhost:8080
 ```
 
-> 💡 باز کردن مستقیم `index.html` هم ممکن است؛ اما بعضی مرورگرها درخواست‌های `fetch` در مسیر `file://` را محدود می‌کنند. برای تجربهٔ مطمئن‌تر، از وب‌سرور محلی استفاده کنید.
+> 💡 Opening `index.html` directly may work, but some browsers restrict `fetch` requests under `file://`. A local web server is the more reliable option.
 
-## 🗂️ ساختار مخزن
+## 🗂️ Repository Structure
 
 ```text
 under-the-noise-rain/
-├── assets/                     # آیکون‌ها، لوگو و قلم‌های محلی
+├── assets/                 # Icons, logo, and bundled fonts
 ├── chapters/
-│   ├── chapter-00.md           # متن فصل‌ها
-│   └── manifest.json           # فهرست و ترتیب فصل‌ها
+│   ├── chapter-00.md       # Persian story chapters
+│   └── manifest.json       # Chapter list and order
 ├── css/
-│   ├── fonts.css               # تعریف قلم‌ها
-│   ├── style.css               # ظاهر خواننده
-│   └── themes.css              # تم‌ها
+│   ├── fonts.css           # Font definitions
+│   ├── style.css           # Reader styles
+│   └── themes.css          # Reading themes
 ├── js/
-│   ├── app.js                  # منطق اصلی رابط
-│   ├── chapters.js             # بارگذاری و نمایش فصل‌ها
-│   └── settings.js             # تنظیمات مطالعه
-├── app-update.json             # تنظیمات به‌روزرسانی اپ
-├── index.html                  # نقطهٔ ورود خواننده
-├── manifest.webmanifest        # تنظیمات PWA
-├── privacy.html                # سیاست حریم خصوصی
-├── sw.js                       # Service Worker و کش آفلاین
-├── poster.png                  # پوستر پروژه
-└── under-the-noise-rain.apk    # نسخهٔ اندروید
+│   ├── app.js              # Main application logic
+│   ├── chapters.js         # Chapter loading and rendering
+│   └── settings.js         # Reading preferences
+├── app-update.json         # App update metadata
+├── index.html              # Reader entry point
+├── manifest.webmanifest    # PWA configuration
+├── privacy.html            # Privacy policy
+├── sw.js                   # Service Worker and offline cache
+├── poster.png              # Project poster
+└── under-the-noise-rain.apk
 ```
 
-## ✍️ افزودن فصل جدید
+## ✍️ Add a Chapter
 
-برای اضافه‌کردن فصل:
+1. Create a chapter file in `chapters/`, for example `chapter-41.md`.
+2. Add its ID, title, and filename to the `chapters` array in `chapters/manifest.json`.
+3. Commit and push the changes to the `main` branch.
+4. After GitHub Pages publishes the update, the new chapter will appear in the reader.
 
-1. فایل فصل را در پوشهٔ `chapters/` بسازید؛ برای نمونه `chapter-41.md`.
-2. مشخصات فصل شامل شناسه، عنوان و نام فایل را به انتهای آرایهٔ `chapters` در `chapters/manifest.json` اضافه کنید.
-3. تغییرات را روی شاخهٔ `main` ثبت و Push کنید.
-4. پس از انتشار نسخهٔ جدید توسط GitHub Pages، فصل در فهرست خواننده نمایش داده می‌شود.
-
-نمونهٔ ورودی در فایل manifest:
+Example manifest entry:
 
 ```json
 {
   "id": "chapter-41",
-  "title": "عنوان فصل جدید",
+  "title": "New Chapter Title",
   "file": "chapter-41.md"
 }
 ```
 
-## 🧰 فناوری‌ها
+## 🧰 Technology
 
-<div align="center">
-
-| بخش | فناوری |
+| Area | Technology |
 | --- | --- |
-| 🧱 ساختار | HTML5 |
-| 🎨 ظاهر و واکنش‌گرایی | CSS3 |
-| ⚙️ منطق برنامه | JavaScript |
-| 📦 نصب وب | Web App Manifest |
-| 📴 پشتیبانی آفلاین | Service Worker + Cache API |
-| 🔤 قلم‌ها | فایل‌های محلی WOFF2 |
+| Structure | HTML5 |
+| Styling and responsive layout | CSS3 |
+| Application logic | JavaScript |
+| Web installation | Web App Manifest |
+| Offline support | Service Worker and Cache API |
+| Typography | Locally bundled WOFF2 fonts |
 
-</div>
+## ⚖️ Copyright
 
-## ⚖️ حقوق اثر
+**All rights reserved.** This repository is not released under an open-source license. No permission is granted to copy, republish, modify, distribute, or commercially use the code, design, assets, or novel text.
 
-**تمام حقوق محفوظ است.** این مخزن تحت مجوز متن‌باز منتشر نشده و مجوزی برای کپی، بازنشر، ویرایش، توزیع یا استفادهٔ تجاری از کد، طراحی، دارایی‌ها یا متن رمان اعطا نمی‌کند.
-
-استفادهٔ شخصی و غیرتجاری برای مطالعه از طریق وب‌سایت یا اپ رسمی مجاز است. برای جزئیات، فایل [LICENSE](LICENSE) را بخوانید.
+Personal, non-commercial reading through the official website or application is permitted. See [LICENSE](LICENSE) for details.
 
 ---
 
-<div align="center" dir="rtl">
+<div align="center">
 
-### 🌧️ اگر هنوز صدایی باقی مانده باشد، شاید ارزش شنیدن داشته باشد.
+**🌧️ Some signals survive the silence.**
 
-**ساخته‌شده با حوصله، کد و کمی نویز.** 📻
-
-[🌐 وب‌سایت](https://mhdlabs.github.io/under-the-noise-rain/) · [💻 مخزن GitHub](https://github.com/MHDLabs/under-the-noise-rain) · [🔒 حریم خصوصی](privacy.html)
+Made with care by MHDLabs.
 
 </div>
